@@ -1,0 +1,4 @@
+seed: 42
+epochs: 5
+batch_size: 128
+lr: 0.001
